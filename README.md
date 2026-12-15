@@ -118,19 +118,17 @@
 
 ## 本地检查
 
-阅读和修改正文不需要安装依赖。提交前运行：
+阅读和修改正文不需要安装依赖。提交前，在仓库根目录用 Node.js 运行只读检查。
 
 ```bash
 node scripts/check-content.mjs
 ```
 
-修改 Mermaid 图示后，使用项目锁定的 Mermaid CLI 版本重新生成 SVG：
+如果修改了 Mermaid 源文件，请按[图示说明](diagrams/README.md)准备 `pnpm` 和本地 Chrome 或 Chromium。下面的命令会用项目锁定的 Mermaid CLI 版本重新生成全部 SVG 图示。生成后再跑一次只读检查。
 
 ```bash
 node scripts/sync-diagrams.mjs render
 ```
-
-生成图示需要 `pnpm` 和本地 Chrome 或 Chromium，详细说明见 [diagrams/README.md](diagrams/README.md)。
 
 ## 参与贡献
 

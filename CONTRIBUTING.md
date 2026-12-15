@@ -32,15 +32,19 @@
 
 1. Fork 仓库并创建主题分支。
 2. 只修改与本次问题直接相关的文件。
-3. 图示修改应同时更新 `diagrams/source/` 中的 Mermaid 源文件和 `diagrams/svg/` 中的生成结果。
-4. 运行内容检查：
+3. 如果修改了 `diagrams/source/` 中的 Mermaid 源文件，按[图示说明](diagrams/README.md)更新 `diagrams/svg/` 中的生成结果。
+4. 如果改了章节标题或顺序，先核对脚本中的章节清单。下面的命令会重写两篇教程的所有章节导航。请先确认各章的 `<!-- chapter-navigation:start -->` 标记之后只有导航，避免覆盖正文。
 
    ```bash
-   node scripts/check-content.mjs
    node scripts/update-navigation.mjs
    ```
 
-5. 检查 Git 差异，确认导航已经同步，并且没有无关格式化或意外删除。
+5. 在仓库根目录运行只读检查。看到 `Content check passed.` 后，检查 Git 差异，确认没有无关改动或意外删除。
+
+   ```bash
+   node scripts/check-content.mjs
+   ```
+
 6. 创建 Pull Request，说明问题、修改方式和验证结果。
 
 ## Pull Request 要求
