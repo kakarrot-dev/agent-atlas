@@ -1,67 +1,55 @@
+<div align="center">
+  <img src="assets/logo.svg" width="88" height="88" alt="AI Agent 产品经理实战 Logo" />
+
 # AI Agent 产品经理实战
 
-一套面向 AI 产品经理的开源中文教程，讨论怎样选择 Agent 场景、定义产品边界，并把模型能力建设成可控、可验证、可持续运营的产品。
+  <p><b>给产品经理的两篇开源中文教程，从判断什么值得交给 Agent 做，到验证它能否上线。</b></p>
+  <p>
+    <a href="book1/README.md"><img src="https://img.shields.io/badge/产品方法-10%20章-b7791f?style=flat-square&amp;labelColor=403d36" alt="入门篇，产品方法 10 章" /></a>
+    <a href="book2/README.md"><img src="https://img.shields.io/badge/产品工程-11%20章-2c6f75?style=flat-square&amp;labelColor=403d36" alt="进阶篇，产品工程 11 章" /></a>
+    <a href="LICENSE-CONTENT"><img src="https://img.shields.io/badge/书稿-CC%20BY--SA%204.0-29271d?style=flat-square&amp;labelColor=403d36" alt="书稿许可 CC BY-SA 4.0" /></a>
+    <a href="LICENSE-CODE"><img src="https://img.shields.io/badge/代码-Apache%202.0-4b6f3d?style=flat-square&amp;labelColor=403d36" alt="代码许可 Apache 2.0" /></a>
+  </p>
+  <p>
+    <a href="book1/00-introduction.md">阅读入门篇</a> ·
+    <a href="book2/00-introduction.md">阅读进阶篇</a> ·
+    <a href="#完整目录">完整目录</a> ·
+    <a href="CONTRIBUTING.md">参与贡献</a> ·
+    <a href="STYLE_GUIDE.md">写作规范</a>
+  </p>
+</div>
 
-[阅读入门篇](book1/00-introduction.md) · [阅读进阶篇](book2/00-introduction.md) · [完整目录](#完整目录) · [参与贡献](CONTRIBUTING.md) · [写作规范](STYLE_GUIDE.md)
+<br/>
 
-| 入门篇：Agent 产品方法 | 进阶篇：Agent 产品工程 |
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg" />
+    <img src="assets/banner-light.svg" width="1000" alt="Agent 产品从选择场景、设计执行路径到评估与上线的过程" />
+  </picture>
+</div>
+
+## 从一个产品问题读起
+
+用户请 Agent 退订并退款。服务商返回了受理编号，钱还没到账。产品界面该显示“已完成”还是“处理中”？如果服务商只同意部分退款，谁来决定接不接受？
+
+这类问题需要同时考虑**用户想要的结果、Agent 获得的授权和能证明结果的证据**。两篇教程可以独立阅读，也可以带着实际项目中的问题直接查阅。
+
+| 你要做的判断 | 推荐章节 | 读的时候留意什么 |
+| --- | --- | --- |
+| 新需求值得用 Agent 做吗？ | [入门篇 2 · 机会识别与场景选择](book1/02-opportunity-and-scenario-selection.md) | 比较任务价值、可行性和风险。 |
+| 退订和退款能让 Agent 自己办到哪一步？ | [入门篇 4 · Agent 产品定义](book1/04-agent-product-definition.md) | 列出允许的动作、需要确认的条件和完成证据。 |
+| 采购订单提交超时，直接重试会重复下单吗？ | [进阶篇 8 · 可靠性工程](book2/08-reliability-engineering.md) | 先查外部订单状态，再决定从哪一步恢复。 |
+| 新版本试了十道题，答对九道就能上线吗？ | [进阶篇 7 · 评估工程](book2/07-harness-and-eval-engineering.md) | 检查样本覆盖范围、执行过程和旧版本表现。 |
+| 调研任务需要多个 Agent 分工吗？ | [进阶篇 11 · 多 Agent 协作](book2/11-multi-agent-engineering.md) | 先比较单个 Agent 的表现，再核算交接成本和权限风险。 |
+
+## 两篇教程怎么选
+
+| [入门篇 · Agent 产品方法](book1/README.md) | [进阶篇 · Agent 产品工程](book2/README.md) |
 | --- | --- |
-| [![AI Agent 产品经理实战入门篇封面](assets/covers/book1-agent-product-method-cover.png)](book1/00-introduction.md) | [![AI Agent 产品经理实战进阶篇封面](assets/covers/book2-agent-product-engineering-cover.png)](book2/00-introduction.md) |
+| <a href="book1/00-introduction.md"><img src="assets/covers/book1-agent-product-method-cover.png" width="180" alt="阅读《AI Agent 产品经理实战》入门篇" /></a> | <a href="book2/00-introduction.md"><img src="assets/covers/book2-agent-product-engineering-cover.png" width="180" alt="阅读《AI Agent 产品经理实战》进阶篇" /></a> |
+| 从客户服务与事务办理、企业知识与办公两组案例出发，沿着产品生命周期学习场景选择、产品定义、评估和运营。 | 按工程问题查阅上下文、知识、记忆、工具和执行路径的设计方法，再看怎样让用户接管任务、验证可靠性和持续运营。 |
 
-> 当前状态：两套教程正文已经完整收录，内容仍在持续校订。仓库优先维护 Markdown 书稿和可编辑图示，暂不维护网站、PDF 或配套工程脚手架。
-
-## 两部分内容，各自解决什么问题
-
-仓库包含两套相互独立、可以分别阅读的内容。
-
-| 内容 | 定位 | 适合解决的问题 | 入口 |
-| --- | --- | --- | --- |
-| `book1` | 入门篇：Agent 产品方法 | 什么需求值得 Agent 化，产品应该做成什么，怎样评估、上线和运营？ | [入门篇说明](book1/README.md) |
-| `book2` | 进阶篇：Agent 产品工程 | 怎样设计 Context、知识、记忆、工具、执行路径、用户控制、评估和生产系统？ | [进阶篇说明](book2/README.md) |
-
-入门篇沿产品生命周期展开，适合系统建立 Agent 产品方法。进阶篇按工程责任组织，适合在实际项目中按问题查阅。两部分可以独立阅读，进阶篇不要求读者先读完入门篇。
-
-## 入门篇：Agent 产品方法
-
-入门篇从机会识别推进到产品定义、评估上线和规模化经营，重点回答四组问题：
-
-1. 什么问题值得 Agent 化？
-2. 产品边界、自主等级和人工介入点怎样定义？
-3. 怎样证明 Agent 有效、可靠且成本可接受？
-4. 上线后怎样运营、迭代并组织跨职能协作？
-
-书稿以客户服务与事务办理 Agent、企业知识与办公 Agent 两条案例线展开。完整章节、案例和写作约定见 [book1/README.md](book1/README.md)。
-
-## 进阶篇：Agent 产品工程
-
-进阶篇沿着 Agent 从理解目标到进入生产的工程链路展开：
-
-```mermaid
-flowchart LR
-    A[Prompt 与 Context] --> B[知识与记忆]
-    B --> C[工具与执行路径]
-    C --> D[Agent 用户体验]
-    D --> E[Eval Harness 与评估]
-    E --> F[可靠性与安全]
-    F --> G[生产运营]
-    G --> H[多 Agent 协作]
-```
-
-现有专题包括：
-
-- Prompt 与 Context Engineering
-- Retrieval / Knowledge Engineering
-- Memory Engineering
-- Tool Loop Engineering
-- Graph Engineering
-- Agent Experience Engineering
-- Eval Harness 与评估工程
-- Reliability Engineering
-- Safety Engineering
-- Production Engineering
-- Multi-Agent Engineering
-
-正在判断什么时候该把任务拆给多个 Agent，可以从[多 Agent 协作](book2/11-multi-agent-engineering.md)读起，先比较单 Agent 基线，再考虑交接证据和人工接管。其他专题的阅读路径见[进阶篇说明](book2/README.md)。
+两篇正文均已收录，仍在持续校订。仓库维护 Markdown 书稿和可编辑图示，暂不提供网站、PDF 或配套工程脚手架。
 
 ## 完整目录
 
@@ -108,22 +96,12 @@ flowchart LR
 
 默认读者理解基本产品工作，不要求具备模型训练或 Agent 编程经验。本书也不提供需要搭建环境的完整工程代码。
 
-## 共同的方法
-
-两部分内容都围绕三个坐标展开：
-
-- **目标**：用户真正要完成什么结果？
-- **行动**：Agent 可以依据什么信息，采取哪些动作？
-- **证据**：团队怎样证明结果正确、风险可控，并能在失败后恢复？
-
-技术术语只有在帮助产品经理做出选择时才进入正文。模型生成的文字、系统记录的状态和外部世界的事实会被明确区分。
-
 ## 项目结构
 
 ```text
 .
 ├── .github/              # Issue 与 Pull Request 模板
-├── assets/               # 全局封面等静态资源
+├── assets/               # 标志、明暗横幅和两篇书稿的封面
 ├── book1/                # 入门篇正文与插图
 ├── book2/                # 进阶篇正文与插图
 ├── diagrams/

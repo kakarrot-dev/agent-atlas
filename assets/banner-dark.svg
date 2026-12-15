@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-labelledby="title desc">
+  <title id="title">AI Agent 产品经理实战 · 选择场景 → 设计执行路径 → 评估与上线</title>
+  <desc id="desc">哪些任务值得交给 Agent？，在哪一步让人接手？，怎样判断可以发布？</desc>
+  <defs>
+    <pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+      <rect width="7" height="7" fill="#2d2e2d"/>
+      <path d="M0 0v7" stroke="#8c887e" stroke-width="2"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="340" rx="20" fill="#2d2e2d"/>
+  <g stroke-linecap="round" stroke-linejoin="round" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+    <path d="M337 113h128m264 0h128" fill="none" stroke="#8c887e" stroke-dasharray="2 9" stroke-width="3"/>
+    <path d="m461 105 12 8-12 8m392-16 12 8-12 8" fill="none" stroke="#e6bf7a" stroke-width="4"/>
+    <g transform="translate(208 113)">
+      <circle cx="-15" cy="7" r="67" fill="url(#hatch)"/>
+      <circle cx="-22" cy="1" r="66" fill="#2a2b2a" stroke="#e9e6dc" stroke-width="4"/>
+      <circle cx="-22" cy="1" r="48" fill="#e6bf7a" stroke="#e9e6dc" stroke-width="3"/>
+      <circle cx="-22" cy="1" r="29" fill="#2a2b2a" stroke="#e9e6dc" stroke-width="3"/>
+      <circle cx="-22" cy="1" r="12" fill="#e9e6dc"/>
+      <path d="M39-36 46-57 78-73 74-51 98-46 65-30Z" fill="#75b5bc" stroke="#e9e6dc" stroke-width="3"/>
+      <path d="M-22 1 74-51" fill="none" stroke="#e9e6dc" stroke-width="5"/>
+      <path d="M-35 65h90" fill="none" stroke="#e9e6dc" stroke-width="4"/>
+    </g>
+    <text x="208" y="248" font-weight="650" font-size="35" fill="#e9e6dc">选择场景</text>
+    <text x="208" y="291" font-size="23" fill="#bbb6a8">哪些任务值得交给 Agent？</text>
+    <g transform="translate(600 113)">
+      <path d="M-92-46-30-66 30-46 92-66V46L30 66-30 46-92 66Z" fill="#2a2b2a" stroke="#e9e6dc" stroke-width="4"/>
+      <path d="M-30-66 30-46V66L-30 46Z" fill="url(#hatch)" stroke="#e9e6dc" stroke-width="3"/>
+      <path d="M-66 25v-35h36L0 13 34-18h32" fill="none" stroke="#e9e6dc" stroke-width="5"/>
+      <circle cx="-66" cy="25" r="10" fill="#75b5bc" stroke="#e9e6dc" stroke-width="3"/>
+      <path d="M-16 13 0-3 16 13 0 29Z" fill="#e6bf7a" stroke="#e9e6dc" stroke-width="3"/>
+      <rect x="53" y="-30" width="24" height="24" rx="4" fill="#75b5bc" stroke="#e9e6dc" stroke-width="3"/>
+    </g>
+    <text x="600" y="248" font-weight="650" font-size="35" fill="#e9e6dc">设计执行路径</text>
+    <text x="600" y="291" font-size="23" fill="#bbb6a8">在哪一步让人接手？</text>
+    <g transform="translate(992 113)">
+      <path d="M-83-62V60H89" fill="none" stroke="#e9e6dc" stroke-width="4"/>
+      <rect x="-64" y="16" width="30" height="43" rx="1" fill="url(#hatch)" stroke="#e9e6dc" stroke-width="3"/>
+      <rect x="-14" y="-9" width="30" height="68" rx="1" fill="#75b5bc" stroke="#e9e6dc" stroke-width="3"/>
+      <rect x="36" y="-32" width="30" height="91" rx="1" fill="#e6bf7a" stroke="#e9e6dc" stroke-width="3"/>
+      <path d="M-64-14-18-43 3-36 62-68M41-69l21 1-8 19" fill="none" stroke="#e9e6dc" stroke-width="5"/>
+      <g transform="translate(70 38) scale(1.1153846153846154)">
+        <circle cx="0" cy="0" r="26" fill="#75b5bc" stroke="#2d2e2d" stroke-width="5"/>
+        <path d="m-10 0 7 7 14-15" fill="none" stroke="#2d2e2d" stroke-width="5"/>
+      </g>
+    </g>
+    <text x="992" y="248" font-weight="650" font-size="35" fill="#e9e6dc">评估与上线</text>
+    <text x="992" y="291" font-size="23" fill="#bbb6a8">怎样判断可以发布？</text>
+  </g>
+</svg>
