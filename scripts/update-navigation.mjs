@@ -49,25 +49,42 @@ const books = [
   },
 ];
 
-const titleOf = async (file) => {
+const readChapter = async (file) => {
   const markdown = await readFile(file, "utf8");
   const heading = markdown.match(/^# (.+)$/m);
   if (!heading) throw new Error(`Missing H1: ${relative(root, file)}`);
-  return heading[1];
+
+  const start = markdown.indexOf(markerStart);
+  const end = markdown.indexOf(markerEnd);
+  if (start !== -1 || end !== -1) {
+    if (
+      start === -1 ||
+      end < start ||
+      start !== markdown.lastIndexOf(markerStart) ||
+      end !== markdown.lastIndexOf(markerEnd)
+    ) {
+      throw new Error(`Invalid navigation markers: ${relative(root, file)}`);
+    }
+    if (markdown.slice(end + markerEnd.length).trim()) {
+      throw new Error(`Content after navigation: ${relative(root, file)}`);
+    }
+  }
+
+  const body = start === -1 ? markdown : markdown.slice(0, start);
+  return { title: heading[1], body: body.trimEnd(), markdown };
 };
 
+const updates = [];
 for (const book of books) {
   const paths = book.chapters.map((chapter) =>
     join(root, book.directory, chapter),
   );
-  const titles = await Promise.all(paths.map(titleOf));
+  const chapters = await Promise.all(paths.map(readChapter));
+  const titles = chapters.map((chapter) => chapter.title);
 
   for (let index = 0; index < paths.length; index += 1) {
     const file = paths[index];
-    const original = await readFile(file, "utf8");
-    const withoutNavigation = original.includes(markerStart)
-      ? original.slice(0, original.indexOf(markerStart)).trimEnd()
-      : original.trimEnd();
+    const { body, markdown } = chapters[index];
 
     const previous = index === 0
       ? `[项目首页](../README.md)`
@@ -85,8 +102,14 @@ for (const book of books) {
       "",
     ].join("\n");
 
-    await writeFile(file, `${withoutNavigation}\n\n${navigation}`, "utf8");
+    const updated = `${body}\n\n${navigation}`;
+    if (updated !== markdown) updates.push({ file, updated });
   }
+}
+
+// Validate both books before writing any chapter.
+for (const { file, updated } of updates) {
+  await writeFile(file, updated, "utf8");
 }
 
 const chapterCount = books.reduce(
@@ -94,4 +117,4 @@ const chapterCount = books.reduce(
   0,
 );
 
-console.log(`Updated navigation for ${chapterCount} chapters.`);
+console.log(`Checked navigation for ${chapterCount} chapters. Updated ${updates.length}.`);
