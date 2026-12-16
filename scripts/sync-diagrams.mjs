@@ -179,7 +179,7 @@ const render = async () => {
   }
 
   const chrome = await chromeExecutable();
-  const puppeteerFile = join(tmpdir(), "pm-ai-agent-book-puppeteer.json");
+  const puppeteerFile = join(tmpdir(), "agent-atlas-puppeteer.json");
   const puppeteerArgs = chrome
     ? ["-p", puppeteerFile]
     : [];

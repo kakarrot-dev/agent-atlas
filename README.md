@@ -1,7 +1,7 @@
 <div align="center">
-  <img src="assets/logo.svg" width="88" height="88" alt="AI Agent 产品经理实战 Logo" />
+  <img src="assets/logo.svg" width="88" height="88" alt="Agent Atlas 标志" />
 
-# AI Agent 产品经理实战
+# Agent Atlas · AI Agent 产品经理实战
 
   <p><b>给产品经理的两篇开源中文教程，从判断什么值得交给 Agent 做，到验证它能否上线。</b></p>
   <p>

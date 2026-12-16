@@ -1,4 +1,4 @@
-# AI Agent 产品经理实战：进阶篇
+# Agent Atlas · AI Agent 产品经理实战：进阶篇
 
 [开始阅读](00-introduction.md) · [返回项目首页](../README.md) · [查看入门篇](../book1/README.md)
 
